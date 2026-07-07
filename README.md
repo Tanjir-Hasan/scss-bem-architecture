@@ -61,7 +61,7 @@ Avoided patterns include:
 # Installation
 
 ```bash
-npx skills add yourusername/scss-bem-architecture
+npx skills add Tanjir-Hasan/scss-bem-architecture
 ```
 
 ---
