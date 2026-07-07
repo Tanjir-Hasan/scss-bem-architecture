@@ -1,0 +1,27 @@
+.page {
+    .wrapper {
+        .content {
+            .dashboard {
+                .card {
+                    .card-title {
+                        font-size: 18px;
+                    }
+
+                    .card-description {
+                        color: #666;
+                    }
+
+                    .button {
+                        .icon {
+                            svg {
+                                path {
+                                    fill: red;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
